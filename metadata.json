@@ -1,0 +1,6 @@
+{
+  "name": "IPTV Player",
+  "description": "A feature-rich IPTV streaming web application supporting M3U playlists, search, categorization, and live player controls. Pre-loaded with FIFA LiveTV streams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
